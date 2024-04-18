@@ -47,7 +47,7 @@ DB_DIR_PATH=/path/example/dir # Host volume directory path dedicated for postgre
 $ docker-compose --build
 ```
 
-## Quick start
+### Quick start
 
 **Create and run containers**
 ```shell
@@ -99,7 +99,7 @@ $ docker start -a laprecon
 ```
 
 
-## Quick troubleshooting
+### Quick troubleshooting
 
 Validate containers are up (STATUS column)
 ```shell
