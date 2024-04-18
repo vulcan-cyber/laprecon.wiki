@@ -1,6 +1,6 @@
 ### Getting Started
 ***
-Installation
+[Installation](https://github.com/vulcan-cyber/laprecon/wiki/Installation)
 
 Usage
 * Configurations
