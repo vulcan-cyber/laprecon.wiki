@@ -4,7 +4,7 @@
 
 Usage
 * [Configurations](https://github.com/vulcan-cyber/laprecon/wiki/Configurations)
-* Basic usage example
+* [Basic Usage](https://github.com/vulcan-cyber/laprecon/wiki/Basic-Usage)
 ***
 ### Modules
 ***
