@@ -40,6 +40,7 @@ $ cd laprecon
 ```dockerfile
 # Must be set
 DB_DIR_PATH=/path/example/dir # Host volume directory path dedicated for postgreSQL data
+REPORT_DIR_PATH=/path/example/dir # Host volume directory path for XLSX reports
 ```
 
 **Build and run**
