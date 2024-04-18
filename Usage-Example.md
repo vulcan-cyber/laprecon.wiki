@@ -292,3 +292,33 @@ Pulling vulcan-lab/test-repo/org-nginx-app ..
 
 Finished pulling images file-tree.
 ```
+
+# Analysis
+
+```
+[?] Select module: Analysis
+   DB
+   Registry
+   Repository
+ > Analysis
+   Quit
+```
+
+For example, let's run labels test
+Before the test, we need to update code repositories Dockerfiles and image registries images metadata.
+
+```
+[?] Select command: Labels
+   File-tree
+ > Labels
+
+[?] Enter the label key prefix: demo_prefix
+
+Starting ... 
+
+Labels analysis finished.
+```
+
+<img width="971" alt="Screenshot 2024-04-18 at 21 04 33" src="https://github.com/vulcan-cyber/laprecon/assets/166018021/70753455-b4c0-4e8f-aef1-ad928c31a546">
+
+
