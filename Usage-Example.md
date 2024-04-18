@@ -10,6 +10,8 @@
                       \/_/                                     
 ```
 
+<br>
+
 # Database initialization
 
 If database was not yet initialized.
@@ -28,6 +30,8 @@ Migrating ...
 Done. 
 
 ```
+
+<br>
 
 # Repository module
 
@@ -208,4 +212,83 @@ Ensure merge requests are synced! Press Ctrl+C to go back menu
 ║     DemoChat      │      1      │ closed  │  2024-04-18 11:36:16  │  2024-04-18 11:48:42  │  2024-04-18 11:48:42  ║
 ║      DemoAI       │      1      │  open   │  2024-04-18 11:36:18  │           -           │           -           ║
 ╚═══════════════════╧═════════════╧═════════╧═══════════════════════╧═══════════════════════╧═══════════════════════╝
+```
+
+<br>
+
+# Registry module
+
+In this example GAR integration is used. 
+<br>For this purpose we configure GCP service account key file in `.env` file in advance
+
+```shell
+GCP_KEY_PATH=./tmp/gcp_sa_key.json
+```
+
+Enter _Registry_ module
+```
+[?] Select module: Registry
+   DB
+ > Registry
+   Repository
+   Analysis
+   Quit
+```
+
+### Fetch repositories
+
+```
+[?] Select command: Fetch repositories
+ > Fetch repositories
+   Fetch metadata
+   Fetch file-tree
+
+...
+...
+
+Starting ... 
+
+Pull available repositories ...
+
+Finished pulling repositories.
+```
+
+### Fetch images metadata
+
+```
+[?] Select command: Fetch metadata
+   Fetch repositories
+ > Fetch metadata
+   Fetch file-tree
+
+...
+...
+
+Pull repositories metadata ... 
+
+Processing vulcan-lab/test-repo/demo-ai-app .. 
+Processing vulcan-lab/test-repo/demo-chat-app .. 
+Processing vulcan-lab/test-repo/org-nginx-app .. 
+
+Finished pulling repositories metadata.
+```
+
+### Fetch images file-tree
+
+```
+[?] Select command: Fetch file-tree
+   Fetch repositories
+   Fetch metadata
+ > Fetch file-tree
+
+...
+...
+
+Starting ... 
+
+Pulling vulcan-lab/test-repo/demo-ai-app .. 
+Pulling vulcan-lab/test-repo/demo-chat-app .. 
+Pulling vulcan-lab/test-repo/org-nginx-app .. 
+
+Finished pulling images file-tree.
 ```
