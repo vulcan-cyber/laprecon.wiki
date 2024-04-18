@@ -51,6 +51,11 @@ Enter _Repository_ module
  > Repository
    Analysis
    Quit
+
+[?] Select repository platform: GitHub
+ > GitHub
+   GitLab
+
 ```
 
 ### Fetch repositories
@@ -233,6 +238,16 @@ Enter _Registry_ module
    Repository
    Analysis
    Quit
+
+[?] Select container registry platform: GAR (Google Artifact Registry)
+   ECR
+ > GAR (Google Artifact Registry)
+
+[?] Region: asia
+
+[?] Select authentication method: Service account key file
+   gcloud CLI (ADC)
+ > Service account key file
 ```
 
 ### Fetch repositories
