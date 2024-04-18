@@ -2,6 +2,12 @@
 
 laprecon is a python (>=3.10) based application that uses a PostgreSQL server to store the data it fetches from the various platforms.
 
+### For maximum compatability, and easy installation and usage of laprecon, it is strongly recommended to use dockerized environment with Docker Compose.
+
+<br>
+
+## Standard setup
+
 * Clone and install
 ```shell
 $ git clone https://github.com/vulcan-cyber/laprecon.git
@@ -17,9 +23,9 @@ $ python3 setup.py install
 $ python3 -m laprecon
 ```
 
-## Dockerized setup
+<br>
 
-### For maximum compatability, and easy installation and usage of laprecon, it is strongly recommended to use dockerized environment with Docker Compose.
+## Dockerized setup
 
 **Clone**
 </br>
