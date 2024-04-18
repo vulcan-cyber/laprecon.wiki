@@ -3,7 +3,7 @@
 [Installation](https://github.com/vulcan-cyber/laprecon/wiki/Installation)
 
 Usage
-* Configurations
+* [Configurations](https://github.com/vulcan-cyber/laprecon/wiki/Configurations)
 * Basic usage example
 ***
 ### Modules
