@@ -100,6 +100,7 @@ GITHUB_ORGANIZATION= # GitHub organization name
 
 After any change in _.env_ run:
 ```shell
+$ docker rm laprecon
 $ docker-compose restart laprecon_app
 [+] Restarting 1/1
  ✔ Container laprecon  Started  
