@@ -3,6 +3,7 @@
 Installation
 
 Usage
+* Configurations
 * Quick start
 * Basic usage example
 ***
