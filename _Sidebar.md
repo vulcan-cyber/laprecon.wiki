@@ -4,7 +4,6 @@
 
 Usage
 * Configurations
-* Quick start
 * Basic usage example
 ***
 ### Modules
