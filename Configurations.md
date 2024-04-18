@@ -30,7 +30,7 @@ Database setup is mandatory
 
 Path to exported reports is mandatory.
 
-Dockerized installation - Put host volume file path.
+Dockerized installation - Put host volume directory path.
 ```
 REPORT_DIR_PATH=/path/example/dir # directory path for XLSX reports
 ```
