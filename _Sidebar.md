@@ -19,10 +19,10 @@ Repository
 
 Analysis
 
-File-tree
-* Usage
-* Technical doc
+* File-tree
+  * Usage
+  * Technical doc
 
-Labels
-* Usage
-* Technical doc
+* Labels
+  * Usage
+  * Technical doc
