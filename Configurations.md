@@ -1,4 +1,4 @@
-laprecon requires configure some values for integrations and processes to work properly. 
+laprecon requires configurations of some values for integrations and processes to work properly. 
 
 When using Docker Compose to run lapreon, all values should be configured in `.env` file of the project. Otherwise, values should be exported as environment variables.
 
