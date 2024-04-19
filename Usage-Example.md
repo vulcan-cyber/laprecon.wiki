@@ -320,7 +320,7 @@ Finished pulling images file-tree.
 ```
 
 For example, let's run labels analysis.
-<br>Before, we need to execute code repositories `Fetch Dockerfiles` and image registry `Fetch metadata`
+<br>Before, it is recommended to run code repositories `Fetch Dockerfiles` and image registry `Fetch metadata`
 
 ```
 [?] Select command: Labels
