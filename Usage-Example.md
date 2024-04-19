@@ -319,8 +319,8 @@ Finished pulling images file-tree.
    Quit
 ```
 
-For example, let's run labels test
-Before the test, we need to update code repositories Dockerfiles and image registries images metadata.
+For example, let's run labels analysis.
+<br>Before, we need to execute code repositories `Fetch Dockerfiles` and image registry `Fetch metadata`
 
 ```
 [?] Select command: Labels
