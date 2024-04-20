@@ -14,14 +14,39 @@ Command to list all image repositories available in registry.
 Command to get metadata of images in one or more repositories.
 <br>This command has two steps for each repository - listing its tags, and for each tag fetch configuration data.
 
-In the white box - array of of tar.gzip layers. In red - digest used to pull image configuration
-<img width="1081" alt="Screenshot 2024-04-20 at 14 40 27" src="https://github.com/vulcan-cyber/laprecon/assets/166018021/3196a606-4f41-492b-b3dd-431da9fd4682">
-<br>
 
-
-From the manifest we store the _tar.gzip_ layers, and from the image configuration the relevant data is `Config` and `RootFS` sections
+`GET /v2/<name>/manifests/<reference>`
 ```
-$ docker inspect IMAGE:TAG
+{
+    "schemaVersion": 2,
+    "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+    "config": {
+        "mediaType": "application/vnd.docker.container.image.v1+json",
+        "size": 16641,
+        "digest": "sha256:b6749520f1e224.."
+    },
+    "layers": [
+        {
+            "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+            "size": 31403516,
+            "digest": "sha256:9e3ea8720c6de96cc.."
+        },
+        {
+            "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+            "size": 10023164,
+            "digest": "sha256:201ffa30101754210.."
+        },
+        ..
+        ..
+        ..
+    ]
+}
+```
+
+From the manifest we store the _tar.gzip_ layers, and from the image configuration the relevant data is `Config` and `RootFS` sections.
+
+`GET /v2/<name>/blobs/<digest>`
+```
 [
     {
         ...
