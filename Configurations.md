@@ -6,7 +6,7 @@ When using Docker Compose to run lapreon, all values should be configured in `.e
 ## Basic configurations
 
 
-**Database setup**
+#### Database setup
 
 Database setup is mandatory
 * Dockerized installation
@@ -26,7 +26,7 @@ Database setup is mandatory
 
 <br>
 
-**Reports path**
+#### Reports path
 
 Path to exported reports is mandatory.
 
@@ -37,7 +37,7 @@ REPORT_DIR_PATH=/path/example/dir # directory path for XLSX reports
 
 <br>
 
-**GitLab**
+#### GitLab
 
 Details required for GitLab integration
 ```
@@ -47,7 +47,7 @@ GITLAB_GROUP= # GitLab group name
 
 <br>
 
-**GitHub**
+#### GitHub
 
 Details required for GitHub integration
 ```
@@ -57,7 +57,7 @@ GITHUB_ORGANIZATION= # GitHub organization name
 
 <br>
 
-**GCP**
+#### GCP
 
 * Service account JSON key file authentication 
 
@@ -80,7 +80,7 @@ GITHUB_ORGANIZATION= # GitHub organization name
 
 <br>
 
-**AWS**
+#### AWS
 
 * [Authenticate](https://docs.aws.amazon.com/cli/latest/userguide/cli-authentication-user.html) using `aws` client on the host
 
