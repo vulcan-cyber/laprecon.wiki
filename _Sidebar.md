@@ -15,7 +15,6 @@ Usage
 Repository
 * GitHub
 * GitLab
-* MR Manager
 
 Analysis
 
