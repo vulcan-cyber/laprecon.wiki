@@ -12,7 +12,7 @@ Usage
 * [ECR](https://github.com/vulcan-cyber/laprecon/wiki/ECR)
 * [GAR](https://github.com/vulcan-cyber/laprecon/wiki/GAR-(Google-Artifact-Registry))
 
-Repository
+[Repository](https://github.com/vulcan-cyber/laprecon/wiki/Repository)
 * GitHub
 * GitLab
 
