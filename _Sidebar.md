@@ -10,7 +10,7 @@ Usage
 ***
 [Registry](https://github.com/vulcan-cyber/laprecon/wiki/Registry)
 * [ECR](https://github.com/vulcan-cyber/laprecon/wiki/ECR)
-* GAR
+* [GAR](https://github.com/vulcan-cyber/laprecon/wiki/GAR-(Google-Artifact-Registry)
 
 Repository
 * GitHub
