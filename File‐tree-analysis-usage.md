@@ -22,7 +22,7 @@ Report example:
 <br>
 **Match ratio** - The ratio between the amount of files that were found on the image (destination files), to amount of source files. For instance, in the example report, match ratio of 0.8125 means that 65 files from the Code2 were detected on Img2. These 65 files are 81.25% of all Code1 files, that were supposed to be detected on Img2.
 
-### Notes
+### Side Notes
 
 * COPY instructions source files wildcards (conf*, conf?.txt) not supported.
 * The code assumes that the build context is the code repository root directory, and not the Dockerfile directory.
