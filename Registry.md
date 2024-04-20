@@ -12,7 +12,12 @@ Command to list all image repositories available in registry.
 ### Fetch metadata
 
 Command to get metadata of images in one or more repositories.
-This command has two steps for each repository - listing its tags, and for each tag fetch configuration data.
+<br>This command has two steps for each repository - listing its tags, and for each tag fetch configuration data.
+
+In the white box - array of of tar.gzip layers. In red - digest used to pull image configuration
+<img width="1081" alt="Screenshot 2024-04-20 at 14 40 27" src="https://github.com/vulcan-cyber/laprecon/assets/166018021/3196a606-4f41-492b-b3dd-431da9fd4682">
+<br>
+
 
 From the manifest we store the _tar.gzip_ layers, and from the image configuration the relevant data is `Config` and `RootFS` sections
 ```
