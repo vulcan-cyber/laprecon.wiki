@@ -13,8 +13,8 @@ Usage
 * [GAR](https://github.com/vulcan-cyber/laprecon/wiki/GAR-(Google-Artifact-Registry))
 
 [Repository](https://github.com/vulcan-cyber/laprecon/wiki/Repository)
-* GitHub
-* GitLab
+* [GitHub](https://github.com/vulcan-cyber/laprecon/wiki/GitHub)
+* [GitLab](https://github.com/vulcan-cyber/laprecon/wiki/GitLab)
 
 Analysis
 
