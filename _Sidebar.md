@@ -16,7 +16,7 @@ Usage
 * [GitHub](https://github.com/vulcan-cyber/laprecon/wiki/GitHub)
 * [GitLab](https://github.com/vulcan-cyber/laprecon/wiki/GitLab)
 
-Analysis
+[Analysis](https://github.com/vulcan-cyber/laprecon/wiki/Analysis)
 
 * File-tree
   * Usage
