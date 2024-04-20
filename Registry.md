@@ -1,4 +1,4 @@
-_Registry_ module allow you to interact with image registries.
+_Registry_ module allow you to integrate with image registries.
 This module levareges [Docker Registry HTTP API v2](https://docker-docs.uclv.cu/registry/spec/api/) to pull relevant data from the registry.
 <br>The current supported schema is [Image Manifest V 2, Schema 2](https://distribution.github.io/distribution/spec/manifest-v2-2/) - `application/vnd.docker.distribution.manifest.v2+json` (not "fat manifest").
 <br>In the next release of laprecon we hope to support also [OCI Image Manifest](https://github.com/opencontainers/image-spec/blob/main/manifest.md)
