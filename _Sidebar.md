@@ -9,7 +9,7 @@ Usage
 ### Modules
 ***
 [Registry](https://github.com/vulcan-cyber/laprecon/wiki/Registry)
-* ECR
+* [ECR](https://github.com/vulcan-cyber/laprecon/wiki/ECR)
 * GAR
 
 Repository
