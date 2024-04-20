@@ -8,7 +8,7 @@ Usage
 ***
 ### Modules
 ***
-Registry
+[Registry](https://github.com/vulcan-cyber/laprecon/wiki/Registry)
 * ECR
 * GAR
 
