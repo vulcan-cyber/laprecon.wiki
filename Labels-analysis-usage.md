@@ -7,6 +7,11 @@ The labels analysis process requires the following data:
 
 For best results, ensure the data you fetched is updated. If not, run the corresponding fetch commands.
 
+### Requirements
+
+You should label the dockerfiles wit preselected unique prefix, to put as the beginning of the labels key.
+<br>This prefix will be later asked for the analysis.
+
 ### Output
 
 Report example:
