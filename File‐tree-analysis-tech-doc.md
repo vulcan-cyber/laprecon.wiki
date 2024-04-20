@@ -122,7 +122,7 @@ We need to demonstrate the relevant phases in the build process. Let’s see how
 ### Where does it fail?
 
 1. If copied files are also deleted later in the Dockerfile.
-2. In [Multi-stage building](https://docs.docker.com/build/building/multi-stage/), source code is commonly copied to a temporary image, and built to binary file/s that are copied to the final application image (in ezCater, about 10%~ of found Dockerfiles use Multi-stage building)
+2. In [Multi-stage building](https://docs.docker.com/build/building/multi-stage/), source code is commonly copied to a temporary image, and built to binary file/s that are copied to the final application image.
 3. Usage of ENV/ARG variables, that are not explicitly configured in the Dockerfile. 
    <br> e.g. vars that were set in the build of the base image, vars that are set in the build command, etc.
 4. If Dockerfile is separated from the code repository
