@@ -23,5 +23,5 @@ Usage
   * [Technical doc](https://github.com/vulcan-cyber/laprecon/wiki/File%E2%80%90tree-analysis-tech-doc)
 
 * Labels
-  * Usage
-  * Technical doc
+  * [Usage](https://github.com/vulcan-cyber/laprecon/wiki/Labels-analysis-usage)
+  * [Technical doc](https://github.com/vulcan-cyber/laprecon/wiki/Labels-analysis-tech-doc)
