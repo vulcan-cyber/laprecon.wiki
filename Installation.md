@@ -102,7 +102,7 @@ laprecon_db         postgres:14.7       "docker-entrypoint.s…"   postgresql   
 If a container is down - try to start it again
 ```shell
 $ docker start laprecon_db # if laprecon_db is down
-$ docker start -a laprecon # if laprecon is down
+$ docker start laprecon # if laprecon is down
 ```
 
 
