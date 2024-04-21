@@ -6,21 +6,18 @@ All values should be configured in `.env` file of the project.
 ## Basic configurations
 
 
-#### Database setup
-
-Database setup is mandatory
+#### Database directory - MANDATORY
 
 ```
-DB_DIR_PATH=/path/example/dir # Host volume directory path dedicated for postgreSQL data
+DB_DIR_PATH=/path/example/dir # Host directory path dedicated for postgreSQL data
 ```
 
 <br>
 
-#### Reports path
+#### Reports directory - MANDATORY
 
-Path to exported reports is mandatory.
 ```
-REPORT_DIR_PATH=/path/example/dir # directory path for XLSX reports
+REPORT_DIR_PATH=/path/example/dir # Host directory path for XLSX reports
 ```
 
 <br>
