@@ -80,6 +80,16 @@ $ docker start -a laprecon
 
 ### Quick troubleshooting
 
+If build process is failed because of decoding error - ensure mandatory configurations are set properly ([Configurations Wiki](https://github.com/vulcan-cyber/laprecon/wiki/Configurations))
+```
+$ docker-compose build
+...
+...
+1 error(s) decoding:
+
+* error decoding 'volumes[3]': invalid spec: :/tmp/reports: empty section between colons
+```
+
 Validate containers are up (STATUS column)
 ```shell
 $ docker-compose ps
@@ -93,3 +103,5 @@ If a container is down - try to start it again
 $ docker start laprecon_db # if laprecon_db is down
 $ docker start -a laprecon # if laprecon is down
 ```
+
+
