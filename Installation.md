@@ -73,7 +73,8 @@ Done.
 ```
 **After exit from the app, container can be started and attached again easily**
 ```shell
-$ docker start -a laprecon
+$ docker start laprecon
+$ docker attach laprecon
 / # ...
 ```
 
