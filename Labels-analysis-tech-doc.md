@@ -54,11 +54,11 @@ For example: **UniquePrefix.laprecon.3254677a7917c6c01f55212f86c57fbf=Dockerfile
 
 #### What is the purpose of this format?
 
-In addition to the `UniquePrefix`, that create uniqueness between labeles created by laprecon, and older labels, there are ideas behind `.${CodeRepositoryName}.MD5_SHA(${Dockerfile_path})=${Dockerfile_path}`.
+In addition to the `UniquePrefix`, that create uniqueness between labeles created by laprecon, and older labels, there are reasons to also use `.${CodeRepositoryName}.MD5_SHA(${Dockerfile_path})=${Dockerfile_path}`.
 
 <br>
 
-The ideas of this part in the label are:
+The purposes of this part in the label are:
 1. Adding the ability to reverse from image label, directly to code repository's Dockerfile.
 2. Adding another level of uniqueness
 
