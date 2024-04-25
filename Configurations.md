@@ -7,7 +7,7 @@ All values should be configured in `.env` file of the project.
 
 
 #### Database directory - MANDATORY
-
+`DB_DIR_PATH` is used for data persistency - place this directory in a safe place.<br>Modification/Removal of this directory or its files, will cause lost of data fetched before.
 ```
 DB_DIR_PATH=/path/example/dir # Host directory path dedicated for postgreSQL data
 ```
