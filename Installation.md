@@ -4,6 +4,8 @@ laprecon is a python (>=3.10) based application that uses a PostgreSQL server to
 
 ### For maximum compatability, and easy installation and usage of laprecon, it is strongly recommended to use dockerized environment with Docker Compose.
 
+### Tested with Docker Compose version v2.19.1
+
 
 **Clone**
 </br>
