@@ -87,7 +87,7 @@ After any change in _.env_ run:
 ```shell
 $ docker stop laprecon
 $ docker rm laprecon
-$ docker-compose restart laprecon_app
+$ docker-compose up -d
 [+] Restarting 1/1
  ✔ Container laprecon  Started  
 $ docker attach laprecon
